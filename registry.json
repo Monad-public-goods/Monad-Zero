@@ -1,0 +1,12 @@
+{
+  "dapps": [
+    {
+      "name": "ExampleDapp",
+      "url": "https://example.com",
+      "repo": "https://github.com/ExampleDapp/CatsAreTerrible",
+      "funding": "No need for funding",
+      "addresses": "0x1234567890123456789012345678901234567890 - main contract (https://testnet.monadvision.com/address/0x1234567890123456789012345678901234567890)",
+      "contact": "@SuperDev1337NewGen on Twitter"
+    }
+  ]
+}

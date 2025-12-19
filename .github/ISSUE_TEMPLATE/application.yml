@@ -1,0 +1,68 @@
+name: Join Monad Zero!
+description: Submit your dApp to the registry.
+title: "[APP]: <Name of your dApp>"
+labels: ["application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## The Pledge
+        By submitting this application, you confirm your project adheres to the **Standard of three zeros**:
+        1. No governance token.
+        2. No usage fees (protocol fees = 0).
+        3. No value extraction (e.g., through data selling, front-running, ads, etc.).
+
+  - type: checkboxes
+    id: pledge
+    attributes:
+      label: I confirm that
+      options:
+        - label: This project has NO governance token and plans to never have one.
+          required: true
+        - label: This project charges NO fees to the user.
+          required: true
+        - label: This project does not extract value from the user in any way.
+          required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Dapp name
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Live website URL
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: Optional. Paste the link to the main repo (GitHub, GitLab, etc.) for your dApp if available.
+
+  - type: textarea
+    id: funding
+    attributes:
+      label: Sustainability model
+      description: Since you charge no fees, how do you survive? (e.g., grants, donations, personal project)
+    validations:
+      required: true
+
+  - type: textarea
+    id: addresses
+    attributes:
+      label: Main Monad contract addresses
+      description: |
+        Please provide the Monad smart contract addresses associated with your dApp. For each address, include a brief description and a link to the verified code on the block explorer.
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (Twitter/Discord/Email/etc.)
+      description: Optional.
