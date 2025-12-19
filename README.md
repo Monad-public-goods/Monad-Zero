@@ -16,7 +16,7 @@ By joining this alliance, we adhere to:
 
 ---
 
-## The Alliance (Verified Dapps)
+## Monad's Public Goods Ecosystem (verified dApps)
 | Dapp Name | Funding Source | Link |
 | :--- | :--- | :--- |
 | *ExampleDapp* | *No need for funding* | *[Website](https://example.com)* |
@@ -31,7 +31,7 @@ Want to add your dapp to the Monad Zero ecosystem? Submit a new issue using our 
 
 **[Submit Application →](https://github.com/Monad-public-goods/Monad-Zero/issues/new?template=application.yml)**
 
-Make sure your dapp adheres to the **Standard of three zeros** before applying.
+Make sure your dapp adheres to the **Standard of Three Zeros** before applying.
 
 ### 2. Get the Badge
 Add this to your README or website to link back here:

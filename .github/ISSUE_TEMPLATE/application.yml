@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         ## The Pledge
-        By submitting this application, you confirm your project adheres to the **Standard of three zeros**:
+        By submitting this application, you confirm your project adheres to the **Standard of Three Zeros**:
         1. No governance token.
         2. No usage fees (protocol fees = 0).
         3. No value extraction (e.g., through data selling, front-running, ads, etc.).
