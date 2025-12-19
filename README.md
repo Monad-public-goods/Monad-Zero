@@ -26,7 +26,14 @@ By joining this alliance, we adhere to:
 ---
 
 ## For Developers
-### 1. Get the Badge
+### 1. Submit Your Dapp
+Want to add your dapp to the Monad Zero ecosystem? Submit a new issue using our application template:
+
+**[Submit Application →](https://github.com/Monad-public-goods/Monad-Zero/issues/new?template=application.yml)**
+
+Make sure your dapp adheres to the **Standard of three zeros** before applying.
+
+### 2. Get the Badge
 Add this to your README or website to link back here:
 
 ```html
