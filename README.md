@@ -16,6 +16,12 @@ By joining this alliance, we adhere to:
 
 ---
 
+## Links
+- **Announcement Tweet:** [Monad Zero announcement](https://x.com/TrulyADog/status/2002055559798030411) - Devs are encouraged to share their dApp in the tweet thread, even if it hasn't been approved here yet.
+- **Telegram Group:** [Monad (uncensored, English, devs + users)](https://t.me/+BkwA2WO-LM8zMzU0) - Uncensored Telegram group for conversations related to Monad for both users and developers.
+
+---
+
 ## Monad's Public Goods Ecosystem (verified dApps)
 | Dapp Name | Funding Source | Link |
 | :--- | :--- | :--- |
